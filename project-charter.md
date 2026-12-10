@@ -5,7 +5,7 @@
 |---|---|
 | Project name | Payment changes |
 | Repository | vickyva1/PM-Sandbox |
-| Sponsor | [name] |
+| Sponsor | Flaviano |
 | Project manager | Vicky |
 | Product owner (PO) | Algis |
 | Developer | Manfredo |
